@@ -1,0 +1,49 @@
+[
+    {
+        "type": "FictionBook",
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "genre": "Fiction",
+        "isbn": "978-0743273565",
+        "is_available": false,
+        "sub_genre": "Classic Tragedy",
+        "target_age_group": "Adult"
+    },
+    {
+        "type": "FictionBook",
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "genre": "Fiction",
+        "isbn": "978-0441013593",
+        "is_available": true,
+        "sub_genre": "Science Fiction",
+        "target_age_group": "Young Adult / Adult"
+    },
+    {
+        "type": "NonFictionBook",
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "genre": "Non-Fiction",
+        "isbn": "978-0062316097",
+        "is_available": true,
+        "subject_area": "Anthropology & World History"
+    },
+    {
+        "type": "NonFictionBook",
+        "title": "Clean Code: Agile Software Craftsmanship",
+        "author": "Robert C. Martin",
+        "genre": "Non-Fiction",
+        "isbn": "978-0132350884",
+        "is_available": true,
+        "subject_area": "Computer Science & Engineering"
+    },
+    {
+        "type": "ReferenceBook",
+        "title": "Encyclopedia of Computer Science",
+        "author": "Anthony Ralston & Edwin D. Reilly",
+        "genre": "Reference",
+        "isbn": "978-0470842799",
+        "is_available": true,
+        "edition": "4th Edition"
+    }
+]
